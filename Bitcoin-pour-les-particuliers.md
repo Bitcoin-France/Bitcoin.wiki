@@ -24,3 +24,5 @@ Bitcoin permet d'envoyer et recevoir des paiements à très peu de frais. À l'e
 --------------------------------------------------------------------------------------
 
 Avec Bitcoin, il n'y a pas de numéro de carte de crédit qui peut être collectée afin d'usurper votre identité. En fait, il est même possible d'envoyer un paiement sans révéler votre identité, presque de la même façon qu'avec de l'argent liquide. Vous devriez toutefois prendre note que des efforts peuvent être requis pour [protéger votre confidentialité](https://fr-bitcoin.org/connexion/).
+
+[![Debuter avec Bitcoin](https://fr-bitcoin.org/wp-content/uploads/debuter-avec-bitcoin.png)](https://fr-bitcoin.org/debuter/)
