@@ -29,3 +29,5 @@ Bitcoin inclut également une fonctionnalité multi-signature qui permet aux bit
 ------------------------------------------------------------------------------------------------
 
 Beaucoup d'organisations doivent produire des documents comptables sur leur activité. Utiliser Bitcoin permet d'offrir le plus haut niveau de transparence puisque vous pouvez fournir des informations que vos membres peuvent utiliser afin de vérifier vos soldes et vos transactions. Les organisations sans but lucratif peuvent aussi permettre au public de visualiser combien elles reçoivent en dons.
+
+[![Debuter avec Bitcoin](https://fr-bitcoin.org/wp-content/uploads/debuter-avec-bitcoin.png)](https://fr-bitcoin.org/debuter/)
